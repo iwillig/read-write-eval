@@ -1,0 +1,23 @@
+
+alias bh := build-html
+alias r := readme
+alias c := clean
+
+sections := `yq -r '.sections | join(" ")' metadata.yml`
+
+build-html:
+    pipenv run pandoc --metadata-file  metadata.yml \
+    --toc --toc-depth=5 \
+    --citeproc \
+    -F pandoc-plantuml \
+    -f markdown -t html {{sections}} \
+    -o index.html
+
+readme:
+    pipenv run pandoc -F pandoc-plantuml \
+    -f markdown -t markdown readme.md \
+    -o ../readme.md
+
+clean:
+    rm ../readme.md
+    rm index.html

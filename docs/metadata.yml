@@ -1,0 +1,11 @@
+title: Democratic Economic Planning
+author: Ivan Willig
+email: iwillig@gmail.com
+description: A manual for understanding this project
+lang: en-US
+toc-title: "Table of Contents"
+sections:
+  - about.md
+  - introduction.md
+  - structure.md
+  - conclusion.md
