@@ -1,6 +1,5 @@
 {:deps {org.clojure/clojure {:mvn/version "1.12.4"}
         cli-matic/cli-matic {:mvn/version "0.5.4"}
-        datalevin/datalevin {:mvn/version "0.10.7"}
         org.clojure/core.logic {:mvn/version "1.1.1"}
         clojure-opennlp/clojure-opennlp {:mvn/version "0.5.0"}
         io.github.tree-sitter/jtreesitter {:mvn/version "0.26.0"}
@@ -8,7 +7,10 @@
         com.brunobonacci/mulog-adv-console {:mvn/version "0.10.1"}
         org.commonmark/commonmark {:mvn/version "0.27.1"}
         org.commonmark/commonmark-ext-yaml-front-matter {:mvn/version "0.27.1"}
-        org.slf4j/slf4j-nop {:mvn/version "2.0.17"}}
+        org.slf4j/slf4j-nop {:mvn/version "2.0.17"}
+        com.github.seancorfield/next.jdbc {:mvn/version "1.3.1093"}
+        org.xerial/sqlite-jdbc {:mvn/version "3.50.3.0"}
+        cheshire/cheshire {:mvn/version "5.13.0"}}
 
  :paths ["src" "resources"]
 
@@ -48,4 +50,4 @@
           :jvm-opts ["-Djdk.attach.allowAttachSelf"]
           :main-opts ["-m" "nrepl.cmdline"
                       "--middleware" "[cider.nrepl/cider-middleware]"
-                      "--port" "7889"]}}}
+                      "--port" "7881"]}}}

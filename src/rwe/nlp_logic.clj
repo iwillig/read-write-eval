@@ -5,6 +5,9 @@
             [opennlp.tools.filters :as filters]))
 
 (def get-sentences (nlp/make-sentence-detector "models/en-sent.bin"))
+
+;; Alias used by rwe.ingest and rwe.markdown
+(def split-sentences get-sentences)
 (def tokenize (nlp/make-tokenizer "models/en-token.bin"))
 (def pos-tag (nlp/make-pos-tagger "models/en-pos-maxent.bin"))
 (def chunker (tb/make-treebank-chunker "models/en-chunker.bin"))
