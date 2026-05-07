@@ -8,4 +8,6 @@ sections:
   - about.md
   - introduction.md
   - structure.md
+  - nlp-logic-pipeline.md
+  - knowledge-base-design.md
   - conclusion.md
